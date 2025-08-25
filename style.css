@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    flex-wrap: wrap;
+}
+.main{
+    border: 2px solid red;
+    max-width: 1200px;
+    height: 600px;
+    display: flex;
+    gap: 20px;
+}
+.box{
+    background-color: red;
+    color: white;
+    width: 250px;
+    height: 250px;
+    margin: 0 auto;
+    margin-top: 17px;
+}
+@media (max-width:793px) {
+    .main{
+        max-width: 834px;
+        height: 1739px;
+    }
+    .box{
+        background-color: green;
+        width: 250px;
+        height: 250px;
+    }
+}
+@media (max-width:523px) {
+    .main{
+        max-width: 523px;
+        height: 3544px;
+    }
+    .box{
+        background-color: blue;
+        width: 250px;
+        height: 250px;
+    }
+}
